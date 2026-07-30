@@ -56,7 +56,7 @@ Developed and run on Kaggle Notebooks with a single Tesla T4 GPU.
 
 ## Author
 
-Md Shamim Islam — MSc Information Security Management
+Md Shamim Islam — MSc
 
 ## License
 
