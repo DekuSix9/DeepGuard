@@ -31,10 +31,10 @@ Total pipeline size: **~114.5M parameters** (~3.68× smaller than an estimated B
 
 | Configuration | Accuracy | F1 |
 |---|---|---|
-| Text only (BERT) | 96.70% | 96.09% |
-| Image only (EfficientNet-B0) | 98.12% | 98.12% |
+| Text only (BERT) | 	96.83% | 96.34 % |
+| Image only (EfficientNet-B0) | 97.31% | 97.36 % |
 | Fixed concatenation (no gating) | 99.60% | 99.60% |
-| **Full MAGF (adaptive gating)** | **99.80%** | **99.80%** |
+| **Full MAGF (adaptive gating)** | **100%** | **100%** |
 
 **Cross-dataset generalization:** the CIFAKE-trained image branch drops to near-random performance (48–52% accuracy, AUC ≈ 0.38–0.52) on all three external face-manipulation datasets, revealing a substantial domain gap between general AI-generated-image artifacts and identity-specific face manipulation — a key limitation discussed in the paper.
 
