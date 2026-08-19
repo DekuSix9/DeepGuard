@@ -31,7 +31,7 @@ Total pipeline size: **~114.5M parameters** (~3.68× smaller than an estimated B
 
 | Configuration | Accuracy | F1 |
 |---|---|---|
-| Text only (BERT) | 	98.10% | 98.12 % |
+| Text only (BERT) | 	96.83% | 96.34 % |
 | Image only (EfficientNet-B0) | 99% | 99.01 % |
 | Fixed concatenation (no gating) | 100% | 100% |
 | **Full MAGF (adaptive gating)** | **100%** | **100%** |
