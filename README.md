@@ -14,7 +14,7 @@ Most existing deepfake/fake-content detectors analyze either text or images in i
 Explanations are generated with LIME (text) and Grad-CAM (image), and presented together for the same prediction.
 
 ## Architecture
-Total pipeline size: **~114.5M parameters** (~3.68× smaller than an estimated BERT-large + ViT-base baseline).
+Total pipeline size: **~115.8M parameters** (~3.68× smaller than an estimated BERT-large + ViT-base baseline).
 
 ## Datasets
 
@@ -31,10 +31,10 @@ Total pipeline size: **~114.5M parameters** (~3.68× smaller than an estimated B
 
 | Configuration | Accuracy | F1 |
 |---|---|---|
-| Text only (BERT) | 	96.83% | 96.34 % |
-| Image only (EfficientNet-B0) | 99% | 99.01 % |
-| Fixed concatenation (no gating) | 100% | 100% |
-| **Full MAGF (adaptive gating)** | **100%** | **100%** |
+| Text only (BERT) | 	97.80% | 97.80 % |
+| Image only (EfficientNet-B0) | 93.40% | 93.01 % |
+| Fixed concatenation (no gating) | 98% | 97.99% |
+| **Full MAGF (adaptive gating)** | **98.50%** | **98.50%** |
 
 **Cross-dataset generalization:** the CIFAKE-trained image branch drops to near-random performance (47.2--48.7% accuracy) on all three external face-manipulation datasets, revealing a substantial domain gap between general AI-generated-image artifacts and identity-specific face manipulation — a key limitation discussed in the paper.
 
